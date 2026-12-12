@@ -15,7 +15,7 @@
   
      <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Gotu&family=La+Belle+Aurore&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Ms+Madi&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=La+Belle+Aurore&display=swap" rel="stylesheet">
  
 </head>
 <body>
@@ -49,13 +49,13 @@
     </nav>
     <div class="sidebar-footer">
       <div class="social">
-        <a href="https://www.instagram.com/by.neuslopez/" target="blank"><i class="fa-brands fa-instagram"></i></a>
-        <a href="https://www.facebook.com/neus.lopez.353" target="blank"><i class="fa-brands fa-facebook"></i></a>
-        <a href="https://www.tiktok.com/@by.neuslopez" target="blank"><i class="fa-brands fa-tiktok"></i></a>
-        <a href="https://t.me/byneuslopez" target="blank"><i class="fa-brands fa-telegram"></i></a>
-        <a href="https://www.youtube.com/@By.neuslopez" target="blank"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.instagram.com/by.neuslopez/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.facebook.com/neus.lopez.353" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.tiktok.com/@by.neuslopez" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://t.me/byneuslopez" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+        <a href="https://www.youtube.com/@By.neuslopez" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
     </div>
-      <p class="copyright">© Neus López 2025</p>
+      <p class="copyright">© Neus López 2026</p>
     </div>
   </aside>
   <main class="contenido">
@@ -71,13 +71,13 @@
         </div>
     </div>
     <div class="galeriaorden">
-    <img src="img/murales/6.jpg" alt="Fragmento 1/7" data-caption="Fragmento 1/7">
-    <img src="img/murales/7.jpg" alt="Fragmento 2/7" data-caption="Fragmento 2/7">
-    <img src="img/murales/8.jpg" alt="Fragmento 3/7"  data-caption="Fragmento 3/7">
-    <img src="img/murales/12.jpg" alt="Fragmento 4/7"  data-caption="Fragmento 4/7">
-    <img src="img/murales/9.jpg" alt="Fragmento 5/7"  data-caption="Fragmento 4/7">
-    <img src="img/murales/10.jpg" alt="Fragmento 6/7"  data-caption="Fragmento 5/7">
-    <img src="img/murales/11.jpg" alt="Fragmento 7/7"  data-caption="Fragmento 5/75">
+    <img loading="lazy" src="img/murales/6.jpg" alt="Fragmento 1/7" data-caption="Fragmento 1/7">
+    <img loading="lazy" src="img/murales/7.jpg" alt="Fragmento 2/7" data-caption="Fragmento 2/7">
+    <img loading="lazy" src="img/murales/8.jpg" alt="Fragmento 3/7"  data-caption="Fragmento 3/7">
+    <img loading="lazy" src="img/murales/12.jpg" alt="Fragmento 4/7"  data-caption="Fragmento 4/7">
+    <img loading="lazy" src="img/murales/9.jpg" alt="Fragmento 5/7"  data-caption="Fragmento 5/7">
+    <img loading="lazy" src="img/murales/10.jpg" alt="Fragmento 6/7"  data-caption="Fragmento 6/7">
+    <img loading="lazy" src="img/murales/11.jpg" alt="Fragmento 7/7"  data-caption="Fragmento 7/7">
     </div>
   </section>
 
@@ -90,10 +90,10 @@
         </div>
     </div>
      <div class="galeriaorden">
-    <img src="img/murales/1.jpg" alt="Fragmento 1/4" data-caption="Fragmento 1/4" >
-    <img src="img/murales/2.jpg" alt="Fragmento 2/4" data-caption="Fragmento 2/4">
-    <img src="img/murales/3.jpg" alt="Fragmento 3/4"  data-caption="Fragmento 3/4">
-    <img src="img/murales/4.jpg" alt="Fragmento 4/4"  data-caption="Fragmento 4/4">
+    <img loading="lazy" src="img/murales/1.jpg" alt="Fragmento 1/4" data-caption="Fragmento 1/4" >
+    <img loading="lazy" src="img/murales/2.jpg" alt="Fragmento 2/4" data-caption="Fragmento 2/4">
+    <img loading="lazy" src="img/murales/3.jpg" alt="Fragmento 3/4"  data-caption="Fragmento 3/4">
+    <img loading="lazy" src="img/murales/4.jpg" alt="Fragmento 4/4"  data-caption="Fragmento 4/4">
     </div>
   </section>
   
@@ -182,10 +182,6 @@
     e.preventDefault();
   });
     
-     document.addEventListener("DOMContentLoaded", function () {
-    const images = document.querySelectorAll('img:not([loading])');
-    images.forEach(img => img.setAttribute('loading', 'lazy'));
-  });
 </script>
 
 

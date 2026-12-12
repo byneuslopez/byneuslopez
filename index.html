@@ -16,7 +16,7 @@
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Gotu&family=La+Belle+Aurore&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Ms+Madi&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=La+Belle+Aurore&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="index.css"/>
   <link rel="stylesheet" href="dafont.css"/>
    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -57,34 +57,19 @@
 
     <div class="sidebar-footer">
       <div class="social">
-        <a href="https://www.instagram.com/by.neuslopez/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-        <a href="https://www.facebook.com/neus.lopez.353" target="_blank"><i class="fa-brands fa-facebook"></i></a>
-        <a href="https://www.tiktok.com/@by.neuslopez" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
-        <a href="https://t.me/byneuslopez" target="_blank"><i class="fa-brands fa-telegram"></i></a>
-       <a href="https://www.youtube.com/@By.neuslopez" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.instagram.com/by.neuslopez/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.facebook.com/neus.lopez.353" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.tiktok.com/@by.neuslopez" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://t.me/byneuslopez" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+       <a href="https://www.youtube.com/@By.neuslopez" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
    
       </div>
-      <p class="copyright">© Neus López 2025</p>
+      <p class="copyright">© Neus López 2026</p>
     </div>
   </aside>
   
 <div class="contenido">
 
-  
-<!-- Modal de vídeo personalizado -->
-<div class="video-modal" id="video-modal">
-  <div class="video-wrapper">
-    <span class="cerrar-modal" id="cerrar-video">&times;</span>
-    <iframe
-      id="iframe-video"
-      src="https://www.youtube.com/embed/aJUzoSTWt80?si=k71umw8QI9kZlSsC" 
-      title="YouTube video player"
-      allowfullscreen
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture">
-    </iframe>
-  </div>
-</div>
-    <!-- Video Modal End -->
 
 <section class="home-layer layer-1 home-hero-full" id="home">
   <div class="home-hero-full-img">
@@ -96,21 +81,14 @@
     <h1>Neus López</h1>
 
     <div class="home-hero-botones">
-      <a href="img/docs/cv.pdf" class="home-btn" download>Descargar CV</a>
-
-      <!--
-      <button class="home-video-btn" id="abrir-video">
-        <span class="play-icon"></span>
-        <span class="video-text">Ver vídeo</span>
-      </button>
-      -->
+      <a href="img/docs/CV.pdf" class="home-btn" download>Descargar CV</a>
     </div>
   </div>
 </section>
 
 <section class="home-layer layer-2 home-presentacion" id="sobremi">
   <div class="home-presentacion-img reveal-right">
-    <img src="img/home/6.jpg" alt="Neus López en su estudio">
+    <img loading="lazy" src="img/home/6.jpg" alt="Neus López en su estudio">
   </div>
 
   <div class="home-presentacion-texto">
@@ -128,9 +106,6 @@
     <a href="sobremi.html" class="home-btn home-btn-dark">Leer más</a>
   </div>
 </section>
-<!--
-/**ESTUDIOS**/
--->
 
 
         <!--Servicios--> 
@@ -143,7 +118,7 @@
   <div class="home-servicios-grid reveal-left">
 
     <a href="obras.html" class="home-servicio-card">
-      <img src="img/home/8.jpg" alt="Obras originales">
+      <img loading="lazy" src="img/home/8.jpg" alt="Obras originales">
       <div class="home-servicio-info">
         <h3>Obras originales</h3>
         <p>Una selección de mi producción.</p>
@@ -151,7 +126,7 @@
     </a>
 
     <a href="encargos.html" class="home-servicio-card">
-      <img src="img/encargos-acuarelas/1.png" alt="Encargos personalizados">
+      <img loading="lazy" src="img/encargos-acuarelas/1.png" alt="Encargos personalizados">
       <div class="home-servicio-info">
         <h3>Encargos</h3>
         <p>Retratos, paisajes e ilustraciones personalizadas.</p>
@@ -159,7 +134,7 @@
     </a>
 
     <a href="murales.html" class="home-servicio-card">
-      <img src="img/murales/9.jpg" alt="Murales">
+      <img loading="lazy" src="img/murales/9.jpg" alt="Murales">
       <div class="home-servicio-info">
         <h3>Murales</h3>
         <p>Mis proyectos artísticos en gran formato.</p>
@@ -167,7 +142,7 @@
     </a>
 
     <a href="eventos.html" class="home-servicio-card">
-      <img src="img/eventos-cuadros/14.jpg" alt="Arte para eventos">
+      <img loading="lazy" src="img/eventos-cuadros/14.jpg" alt="Arte para eventos">
       <div class="home-servicio-info">
         <h3>Arte para eventos</h3>
         <p>Live Art y pintura en directo para momentos especiales.</p>
@@ -202,6 +177,16 @@
         <input type="tel" name="telefono" placeholder="Teléfono (opcional)">
       </div>
 
+      <select name="servicio" required aria-label="¿Qué te interesa?">
+        <option value="" disabled selected>¿Qué te interesa?</option>
+        <option value="Encargo">Encargo: Cuadro, acuarela, ilustración…</option>
+        <option value="Live Art">Live Art para un evento</option>
+        <option value="Encargo y Live Art">Aún no lo sé (Encargos y Live Art)</option>
+        <option value="Otra consulta">Otra consulta o colaboración</option>
+      </select>
+
+      <input type="text" name="presupuesto_aproximado" placeholder="Presupuesto aproximado (opcional)">
+
       <input type="text" name="subject" placeholder="Asunto" required>
       <textarea name="message" rows="5" placeholder="Mensaje" required></textarea>
 
@@ -214,14 +199,14 @@
     <h2 class="titulo">También puedes encontrarme en mis redes sociales: </h2>
   </div>
   <div class="redes">
-    <a href="https://www.instagram.com/by.neuslopez/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-        <a href="https://www.facebook.com/neus.lopez.353" target="_blank"><i class="fa-brands fa-facebook"></i></a>
-        <a href="https://www.tiktok.com/@by.neuslopez" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
-        <a href="https://t.me/byneuslopez" target="_blank"><i class="fa-brands fa-telegram"></i></a>
-       <a href="https://www.youtube.com/@By.neuslopez" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+    <a href="https://www.instagram.com/by.neuslopez/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.facebook.com/neus.lopez.353" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://www.tiktok.com/@by.neuslopez" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://t.me/byneuslopez" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+       <a href="https://www.youtube.com/@By.neuslopez" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
   </div>
    <!-- Back to Top -->
-    <a href="#" class="back-to-top"><i class="fa fa-angle-double-up"></i></a>
+    <a href="#" class="back-to-top" aria-label="Volver arriba"><i class="fa fa-angle-double-up"></i></a>
 
   </div>
 </section>
@@ -244,34 +229,6 @@
       topbar.style.display = "flex";
     });
 
-    // Abrir/cerrar modal vídeo
-   const abrir = document.getElementById("abrir-video");
-const cerrar = document.getElementById("cerrar-video");
-const modal = document.getElementById("video-modal");
-const iframe = document.getElementById("iframe-video");
-
-if (abrir) {
-  abrir.addEventListener("click", () => {
-    modal.style.display = "flex";
-    iframe.src += "?autoplay=1";
-  });
-}
-
-if (cerrar) {
-  cerrar.addEventListener("click", () => {
-    modal.style.display = "none";
-    iframe.src = iframe.src.replace("?autoplay=1", "");
-  });
-}
-
-if (modal) {
-  modal.addEventListener("click", (e) => {
-    if (e.target === modal) {
-      modal.style.display = "none";
-      iframe.src = iframe.src.replace("?autoplay=1", "");
-    }
-  });
-}
     // Mostrar botón scroll
     const backToTop = document.querySelector(".back-to-top");
     window.addEventListener("scroll", function () {
@@ -281,25 +238,6 @@ if (modal) {
     document.querySelector(".back-to-top").addEventListener("click", function (e) {
       e.preventDefault();
       window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-
-    // Activar desplegables
-    const botones = document.querySelectorAll(".formacion-btn");
-    botones.forEach(btn => {
-      btn.addEventListener("click", () => {
-        const bloque = btn.closest(".bloque");
-        const contenido = bloque.querySelector(".formacion-contenido");
-        const flecha = btn.querySelector(".flecha");
-
-        contenido.classList.toggle("activa");
-        btn.classList.toggle("activa");
-        flecha.classList.toggle("activa");
-      });
-    });
-
-    // Lazy loading
-    document.querySelectorAll('img:not([loading])').forEach(img => {
-      img.setAttribute('loading', 'lazy');
     });
 
     // Desactivar clic derecho
