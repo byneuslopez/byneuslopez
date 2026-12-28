@@ -856,3 +856,6 @@ html, body {
 .link-catalogo:hover{
   opacity:.6;
 }
+/* Zona de pulsación más grande en móvil (no cambia el aspecto) */
+.formacion-btn, .expo-toggle { position: relative; }
+.formacion-btn::after, .expo-toggle::after { content: ""; position: absolute; inset: -10px; }
