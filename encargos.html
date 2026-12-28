@@ -48,6 +48,7 @@
         <li><a href="#oleo">- Cuadros al óleo</a></li>
         <li><a href="#acuarela">- Acuarela</a></li>
         <li><a href="#tinta">- Acuarela y tinta </a></li>
+        <li><a href="#opiniones">- Opiniones</a></li>
       </ul>
     </nav>
 
@@ -157,6 +158,33 @@ A partir de 50€</p>
   </section>
   -->
   
+  <!-- OPINIONES -->
+  <section class="opiniones" id="opiniones">
+    <span class="opiniones-etiqueta">Opiniones</span>
+    <h2>Lo que dicen quienes ya tienen su encargo</h2>
+    <div class="opiniones-grid">
+      <figure class="opinion">
+        <div class="opinion-estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+        <blockquote>Encargué una acuarela de una foto de boda para mi amiga y le encantó. Encantadas con el resultado. ¡Repetiremos!</blockquote>
+        <button type="button" class="opinion-leer">Leer más</button>
+        <figcaption><strong>A. F.</strong><span>Acuarela de boda · Regalo</span></figcaption>
+      </figure>
+      <figure class="opinion">
+        <img class="opinion-foto" src="img/opiniones/miguel.jpg" alt="Tres ilustraciones a acuarela y tinta enmarcadas" loading="lazy" onerror="this.remove()">
+        <div class="opinion-estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+        <blockquote>Las ilustraciones quedaron perfectas y fue un regalo muy especial. Todo de 10.</blockquote>
+        <button type="button" class="opinion-leer">Leer más</button>
+        <figcaption><strong>M. S.</strong><span>3 ilustraciones · Regalo</span></figcaption>
+      </figure>
+      <figure class="opinion">
+        <div class="opinion-estrellas" aria-label="5 de 5 estrellas">★★★★★</div>
+        <blockquote>La rapidez y el trato. Un 10.</blockquote>
+        <button type="button" class="opinion-leer">Leer más</button>
+        <figcaption><strong>Alejandra Soteras</strong><span>Acuarela de dos perritos · Regalo</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
    <section class="llamada">
       <h2>¿Tienes una idea?</h2>
       <p>Haz clic en el botón de contacto para hablar sin compromiso.</p>
@@ -269,5 +297,19 @@ A partir de 50€</p>
 </script>
 
 
+
+<script>
+  // Opiniones: "Leer más" solo en las que no caben
+  document.querySelectorAll('.opinion').forEach(op => {
+    const texto = op.querySelector('blockquote');
+    const btn = op.querySelector('.opinion-leer');
+    if (!texto || !btn) return;
+    if (texto.scrollHeight <= texto.clientHeight + 2) { btn.remove(); return; }
+    btn.addEventListener('click', () => {
+      const abierta = op.classList.toggle('abierta');
+      btn.textContent = abierta ? 'Leer menos' : 'Leer más';
+    });
+  });
+</script>
 </body>
 </html>

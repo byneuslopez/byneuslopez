@@ -688,3 +688,116 @@ font-family: "La Belle Aurore", cursive;
 }
 
 .carousel-viewport:hover::after{ opacity:1; }
+
+/* ===== OPINIONES ===== */
+.opiniones {
+  max-width: 1100px;
+  margin: 80px auto 40px;
+  padding: 0 16px;
+  text-align: left;
+}
+.opiniones-etiqueta {
+  color: #8ba085;
+  font-size: 15px;
+}
+.opiniones h2 {
+  text-align: left;
+  font-family: "Fraunces", serif;
+  font-size: 36px;
+  font-weight: 300;
+  color: #222;
+  margin: 4px 0 30px;
+}
+.opiniones h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: #bfc5cb;
+  margin-top: 12px;
+}
+.opiniones-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+.opinion {
+  margin: 0;
+  background: #f7f8f9;
+  border-radius: 18px;
+  padding: 28px 26px 24px;
+  position: relative;
+}
+.opinion::before {
+  content: "\201C";
+  font-family: "Fraunces", serif;
+  font-size: 70px;
+  line-height: 1;
+  color: #8ba085;
+  opacity: 0.35;
+  position: absolute;
+  top: 10px;
+  right: 22px;
+}
+.opinion-estrellas {
+  color: #8ba085;
+  letter-spacing: 3px;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+.opinion blockquote {
+  margin: 0 0 18px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #444;
+  font-style: italic;
+}
+.opinion figcaption strong {
+  display: block;
+  font-size: 15px;
+  color: #222;
+}
+.opinion figcaption span {
+  font-size: 13px;
+  color: #888;
+}
+@media (max-width: 768px) {
+  .opiniones { margin-top: 50px; }
+  .opiniones h2 { font-size: 28px; }
+}
+
+/* Opiniones compactas + foto */
+.opinion blockquote {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.opinion.abierta blockquote {
+  display: block;
+  -webkit-line-clamp: unset;
+}
+.opinion-leer {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-bottom: 16px;
+  color: #8ba085;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.opinion figcaption { margin-top: 10px; }
+.opinion-foto {
+  display: block;
+  width: calc(100% + 52px);
+  margin: -28px -26px 20px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 18px 18px 0 0;
+}
+.opinion:has(.opinion-foto)::before { display: none; }
+.opinion-leer { margin-bottom: 8px; }
